@@ -1,0 +1,40 @@
+{
+  "checks": {
+    "Сайт": {
+      "up": true,
+      "since": "2026-12-04T17:59:19+00:00",
+      "reason": "код 200",
+      "ms": 1068,
+      "checked": "2026-12-04T17:59:19+00:00",
+      "reminded": null
+    },
+    "Стан сервера": {
+      "up": true,
+      "since": "2026-12-04T17:59:19+00:00",
+      "reason": "код 200",
+      "ms": 588,
+      "checked": "2026-12-04T17:59:19+00:00",
+      "reminded": null
+    },
+    "Тестовий сайт": {
+      "up": true,
+      "since": "2026-12-04T17:59:19+00:00",
+      "reason": "код 401",
+      "ms": 887,
+      "checked": "2026-12-04T17:59:19+00:00",
+      "reminded": null
+    }
+  },
+  "certs": {
+    "apartments.grayspromotion.shop": {
+      "days": 44,
+      "warned": null
+    },
+    "preview.apartments.grayspromotion.shop": {
+      "days": 53,
+      "warned": null
+    }
+  },
+  "heartbeat": "2026-12-04T17:59:19+00:00",
+  "last_run": "2026-12-04T17:59:19+00:00"
+}
