@@ -2,6 +2,7 @@ name: Перевірка сайту
 
 on:
   schedule:
+    # every 5 minutes; GitHub may start a run a few minutes late
     - cron: "*/5 * * * *"
   workflow_dispatch:
     inputs:
