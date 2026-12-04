@@ -2,8 +2,8 @@ name: Перевірка сайту
 
 on:
   schedule:
-    # every 5 minutes; GitHub may start a run a few minutes late
-    - cron: "*/5 * * * *"
+    # every 5 minutes, off the busy top of the hour; GitHub may start a run a few minutes late
+    - cron: "3-58/5 * * * *"
   workflow_dispatch:
     inputs:
       test_message:
