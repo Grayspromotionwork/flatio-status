@@ -29,11 +29,11 @@ UA = "flatio-status/1.0 (+uptime check)"
 
 # name, url, accepted HTTP codes, text that must be on the page ("" = no text check), alert?
 CHECKS = [
-    ("Сайт", "https://apartments.grayspromotion.shop/?lang=ua", {200}, "ALEЯ", True),
-    ("Стан сервера", "https://apartments.grayspromotion.shop/health/ready", {200}, '"database":"ok"', True),
+    ("Сайт", "https://kvartyry.aleya.in.ua/?lang=ua", {200}, "ALEЯ", True),
+    ("Стан сервера", "https://kvartyry.aleya.in.ua/health/ready", {200}, '"database":"ok"', True),
     ("Тестовий сайт", "https://preview.apartments.grayspromotion.shop/", {200, 401}, "", False),
 ]
-CERT_HOSTS = ["apartments.grayspromotion.shop", "preview.apartments.grayspromotion.shop"]
+CERT_HOSTS = ["kvartyry.aleya.in.ua", "apartments.grayspromotion.shop", "preview.apartments.grayspromotion.shop"]
 CERT_WARN_DAYS = 10
 TIMEOUT = 20
 RETRY_DELAY = 30
