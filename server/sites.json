@@ -1,0 +1,23 @@
+{
+  "checks": [
+    {"name": "Каталог квартир ALEЯ", "url": "https://kvartyry.aleya.in.ua/?lang=ua", "text": "ALEЯ"},
+    {"name": "Каталог квартир ALEЯ: сервер і база", "url": "https://kvartyry.aleya.in.ua/health/ready", "text": "\"database\":\"ok\""},
+    {"name": "Сайт ЖК ALEЯ", "url": "https://www.aleya.in.ua/", "text": "ALEЯ"},
+    {"name": "Сайт Orange Park", "url": "https://www.orangepark.ua/", "text": "Orange Park"},
+    {"name": "Сайт ODG Development", "url": "https://www.odg-development.in.ua/", "text": "ODG"},
+    {"name": "Квіз Orange Park", "url": "https://www.quiz.orangepark.ua/", "text": "Orange Park"},
+    {"name": "Публічний договір Orange Park", "url": "https://www.service.orangepark.ua/", "text": "OrangePark"},
+    {"name": "Сайт «Світло з тобою»", "url": "https://www.svitlo.grayspromotion.shop/", "text": "Світло з тобою"}
+  ],
+  "certs": [
+    {"host": "kvartyry.aleya.in.ua", "name": "Каталог квартир ALEЯ", "ours": true},
+    {"host": "apartments.grayspromotion.shop", "name": "Стара адреса каталогу", "ours": true},
+    {"host": "preview.apartments.grayspromotion.shop", "name": "Тестовий сайт каталогу", "ours": true},
+    {"host": "www.aleya.in.ua", "name": "Сайт ЖК ALEЯ"},
+    {"host": "www.orangepark.ua", "name": "Сайт Orange Park"},
+    {"host": "www.odg-development.in.ua", "name": "Сайт ODG Development"},
+    {"host": "www.quiz.orangepark.ua", "name": "Квіз Orange Park"},
+    {"host": "www.service.orangepark.ua", "name": "Публічний договір Orange Park"},
+    {"host": "www.svitlo.grayspromotion.shop", "name": "Сайт «Світло з тобою»"}
+  ]
+}
