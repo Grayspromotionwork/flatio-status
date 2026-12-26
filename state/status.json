@@ -4,41 +4,41 @@
       "up": true,
       "since": "2026-12-12T04:29:28+00:00",
       "reason": "код 200",
-      "ms": 1097,
-      "checked": "2026-12-19T04:54:28+00:00",
+      "ms": 966,
+      "checked": "2026-12-26T06:39:58+00:00",
       "reminded": null
     },
     "Каталог квартир ALEЯ: сервер і база": {
       "up": true,
       "since": "2026-12-12T04:29:28+00:00",
       "reason": "код 200",
-      "ms": 435,
-      "checked": "2026-12-19T04:54:28+00:00",
+      "ms": 437,
+      "checked": "2026-12-26T06:39:58+00:00",
       "reminded": null
     },
     "Тестовий сайт каталогу": {
       "up": true,
       "since": "2026-12-12T04:29:28+00:00",
       "reason": "код 401",
-      "ms": 629,
-      "checked": "2026-12-19T04:54:28+00:00",
+      "ms": 649,
+      "checked": "2026-12-26T06:39:58+00:00",
       "reminded": null
     }
   },
   "certs": {
     "apartments.grayspromotion.shop": {
-      "days": 30,
+      "days": 83,
       "warned": null
     },
     "preview.apartments.grayspromotion.shop": {
-      "days": 39,
+      "days": 32,
       "warned": null
     },
     "kvartyry.aleya.in.ua": {
-      "days": 78,
+      "days": 71,
       "warned": null
     }
   },
-  "heartbeat": "2026-12-19T04:54:28+00:00",
-  "last_run": "2026-12-19T04:54:28+00:00"
+  "heartbeat": "2026-12-26T06:39:58+00:00",
+  "last_run": "2026-12-26T06:39:58+00:00"
 }
